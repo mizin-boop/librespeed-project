@@ -1,4 +1,4 @@
-FROM php:8.3-fpm-bookworm
+FROM php:8.6-fpm-bookworm
 
 ARG LIBRESPEED_VERSION=v6.2.0
 
